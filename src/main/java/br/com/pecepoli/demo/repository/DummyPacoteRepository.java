@@ -8,6 +8,7 @@ import br.com.pecepoli.demo.domain.Localidade;
 import br.com.pecepoli.demo.domain.Pacote;
 import br.com.pecepoli.demo.domain.TransladoAereo;
 import com.github.javafaker.Faker;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.stereotype.Component;
 
 import java.util.ArrayList;
@@ -16,6 +17,11 @@ import java.util.Locale;
 import java.util.Random;
 
 @Component
+@ConditionalOnProperty(
+    name = "repository.type",
+    havingValue = "dummy",
+    matchIfMissing = true
+)
 public class DummyPacoteRepository implements PacoteRepository {
     private final Random random = new Random();
 

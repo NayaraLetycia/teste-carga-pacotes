@@ -27,4 +27,6 @@ Para executar o projeto, siga os passos abaixo:
 2. Clicar a classe `DemoApplication` com o botão direito do mouse
 3. Escolher a opção `Run 'DemoApplication.main()'`
 
+## Como acessar a parte web
 
+1. Abrir o *browser* na url http://localhost:8080/ 
